@@ -1,3 +1,5 @@
+![PocketBrain: import notes, search them, see how they connect and practise recall. Runs in your browser with no account, build step, API key or upload.](assets/pocketbrain-banner.svg)
+
 # PocketBrain
 
 A small browser-based knowledge workspace by Tiago Fitas.
